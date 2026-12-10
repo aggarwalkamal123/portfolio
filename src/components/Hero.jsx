@@ -88,7 +88,7 @@ export default function Hero() {
                     {/* Roles */}
                     <div className="mt-5 flex animate-[heroFadeUp_0.8s_0.16s_ease-out_both] flex-wrap items-center justify-center gap-x-3 gap-y-2 text-lg font-semibold sm:text-xl md:justify-start">
                         <span className="text-zinc-800 dark:text-zinc-200">
-                            Data Analyst
+                            Software Developer
                         </span>
 
                         <span className="text-blue-500 dark:text-blue-400">
@@ -96,7 +96,7 @@ export default function Hero() {
                         </span>
 
                         <span className="text-zinc-800 dark:text-zinc-200">
-                            Full Stack Developer
+                            Data Analyst
                         </span>
 
                         <span className="text-blue-500 dark:text-blue-400">
@@ -110,12 +110,12 @@ export default function Hero() {
 
                     {/* Description */}
                     <p className="mx-auto mt-6 max-w-2xl animate-[heroFadeUp_0.8s_0.24s_ease-out_both] text-sm leading-7 text-zinc-500 sm:text-base sm:leading-8 md:mx-0 dark:text-zinc-400">
-                        Final-year B.Tech IT student passionate about Data
-                        Analytics, Machine Learning, AI, and Web Development.
-                        Skilled in Python, C++, JavaScript, React.js, Next.js,
-                        and data-driven problem solving, with a focus on
-                        building practical applications and insightful
-                        solutions.
+                        Final-year B.Tech IT student passionate about Software
+                        Development, Testing, Data Analytics, and AI/ML.
+                        Skilled in C++, Java, Python, JavaScript, SQL,
+                        React.js, and Next.js, with a focus on solving
+                        real-world problems and building reliable,
+                        practical applications.
                     </p>
 
                     {/* Actions */}

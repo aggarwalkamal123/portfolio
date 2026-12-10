@@ -118,16 +118,14 @@ export default function About() {
                         "
                     >
                         I&apos;m a final-year B.Tech. Information Technology student at USICT,
-                        GGSIPU, with a strong interest in Data Analytics, Machine Learning,
-                        Artificial Intelligence, and Full-Stack Web Development. I enjoy
-                        working with data to uncover meaningful insights, building machine
-                        learning and deep learning solutions, and developing modern,
-                        responsive web applications that solve practical problems. My
-                        technical foundation includes Python, C++, JavaScript, React.js,
-                        Next.js, SQL, data analysis, data visualization, and machine learning
-                        frameworks. I&apos;m also interested in exploring new technologies,
-                        improving my problem-solving skills, and turning ideas into
-                        practical, user-focused, and data-driven solutions.
+                        GGSIPU, with an interest in Software Development, Testing, Data
+                        Analytics, and AI/ML. I enjoy building web applications, working
+                        with data, and creating solutions to practical problems. My
+                        technical foundation includes C++, Java, Python, JavaScript, SQL,
+                        React.js, Next.js, FastAPI, DSA, OOPs, and DBMS. I&apos;m a quick
+                        learner and a team player, always keen to explore new technologies,
+                        improve my problem-solving skills, and turn ideas into reliable,
+                        user-focused solutions.
                     </p>
                 </div>
 
@@ -276,7 +274,7 @@ export default function About() {
                                                 dark:text-blue-400
                                             "
                                         >
-                                            8.32 / 10
+                                            8.33 / 10
                                         </span>
                                     </p>
                                 </div>
@@ -302,7 +300,7 @@ export default function About() {
                                             dark:text-zinc-500
                                         "
                                     >
-                                        September 2023 - August 2027
+                                        September 2023 - June 2027
                                     </p>
                                 </div>
                             </div>
